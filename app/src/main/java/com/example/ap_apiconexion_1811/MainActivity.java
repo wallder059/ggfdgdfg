@@ -28,7 +28,7 @@ import java.util.ArrayList;
 
 public class MainActivity extends AppCompatActivity {
 
-    String apiURL = "http://demoapi.somee.com/api/productos";
+    String apiURL = "http://192.168.0.19:5000/api/productos";
     RecyclerView recyclerView;
     ArrayList<Producto> listaProductos = new ArrayList<>();
     EditText txtProducto, txtPrecio, txtUnidad, txtCategoria;
